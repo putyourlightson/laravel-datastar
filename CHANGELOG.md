@@ -1,5 +1,9 @@
 # Release Notes for Datastar
 
+## 1.0.4 - 2026-11-11
+
+- The package now includes Datastar [1.0.4](https://github.com/starfederation/datastar/releases/tag/v1.0.4).
+
 ## 1.0.3 - 2026-08-29
 
 - The package now includes Datastar [1.0.3](https://github.com/starfederation/datastar/releases/tag/v1.0.3).
